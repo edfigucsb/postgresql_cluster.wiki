@@ -14,6 +14,6 @@ Servers
 
 Users
 * Eddie - super admin
-* Kevin - super admin
-* clearpass - read only to clearpassdb
+* Kevin - super admin - password in Delinea
+* clearpass - read only to clearpassdb - password in Delinea
 
