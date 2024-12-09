@@ -1,0 +1,19 @@
+Kevin and team required an HA Postgresql db service for their Aruba Clearpass radius server. 
+
+I forked this repository, updated automation/var/main.yaml and automation/inventory. 
+
+# Deployment
+
+Made a few changes for our environment.
+
+Servers
+* HAProxy load balancer to cpsql.its.ucsb.edu
+* * Listens on port 5000 instead of typical port 5423
+* Postgresql v.16 to cpsql1.its.ucsb.edu and cpsql2.its.ucsb.edu
+* * Only accepts postgresql traffic from cpsql.its.ucsb.edu
+
+Users
+* Eddie - super admin
+* Kevin - super admin
+* clearpass - read only to clearpassdb
+
