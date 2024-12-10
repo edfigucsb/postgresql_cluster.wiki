@@ -1,5 +1,7 @@
 Welcome to the postgresql_cluster wiki!
 
+This DB cluster is used by the NOC for Aruba Clearpass. Data is mostly MAC addresses but content questions should be directed to Kevin Schmidt.
+
 # Servers
 * cpsql
 * cpsql1
