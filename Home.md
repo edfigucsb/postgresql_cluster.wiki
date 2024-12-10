@@ -26,11 +26,14 @@ Both are identical.
 **Services**
 - Postgresql Version 16
   - Only accecpts postgresql connections from cpsql
+  - files are specifically installed at /bin/pgsql-16/
+  - no systemd service, see patroni
 - etcd
   - distributed key store, how nodes share cluster status
   - systemd service
 - patroni
   - manages replication and failover
+  - systemd service manages running postgres service
   - uses etcd
   - `patronictl` to interact and view status
 - cron
