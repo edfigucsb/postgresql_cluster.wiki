@@ -13,7 +13,7 @@ Servers
 * * Only accepts postgresql traffic from cpsql.its.ucsb.edu
 
 Users
-* Eddie - super admin
+* admin - super admin - password in [Delinea](https://ucsantabarbara.secretservercloud.com/app/#/secrets/9326/) 
 * Kevin - super admin - password in Delinea
 * clearpass - read only to clearpassdb - password in Delinea
 
