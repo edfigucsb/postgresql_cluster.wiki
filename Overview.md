@@ -17,3 +17,13 @@ Users
 * Kevin - super admin - password in Delinea
 * clearpass - read only to clearpassdb - password in Delinea
 
+# Local Backups
+
+in /etc/cron.daily/backup_postgresql
+
+```cron
+# delete backups older than 40 days
+10 0 * * * /usr/bin/find /backup -name "*.backup" -type f -mtime +40 -delete
+# run backup script
+0 0 * * * /bin/bash /usr/local/bin/backup_pg.sh
+```
